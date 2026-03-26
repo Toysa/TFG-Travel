@@ -41,6 +41,7 @@ Cada vez que modifiques el proyecto:
 
 git add .
 git commit -m "Descripción de los cambios"
+git pull origin main --rebase
 git push
 
 ---
