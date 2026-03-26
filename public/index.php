@@ -76,7 +76,7 @@
           <button class="cta" type="submit">Buscar</button>
         </form>
 
-        <p class="note">📞 641 500 981 · ✉️ info@tfgtravel.com</p>
+        <p class="note">📞 675 70 78 01 · ✉️ mariomartinez@tfgtravel.com</p>
       </div>
     </div>
   </section>
